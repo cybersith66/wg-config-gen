@@ -1,0 +1,8 @@
+__pycache__
+.cfg
+*.cfg
+.DS_Store
+.env
+.venv
+venv
+exports

@@ -1,0 +1,12 @@
+# The DNS servers the client should use
+DNS = "DNS_IP_1, DNS_IP_2"
+
+# The IP ranges usually used for accessing internal resources only (VPN Split Tunnel)
+# Example: Accessing only the home network 192.168.1.0/24
+SPLIT_ALLOWED_IPS = "NETWORK_CIDR_RANGE, NETWORK_CIDR_RANGE_2"
+
+# The Public Key of your WireGuard SERVER
+SERVER_PUB_KEY = "YOUR_SEVER_PUB_KEY"
+
+# The external IP:PORT or Domain:PORT of your WireGuard server
+SERVER_ENDPOINT = "YOUR_SERVER_HOST:51820"
